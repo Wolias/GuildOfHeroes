@@ -10,4 +10,10 @@ public class Game {
         ReleaseYear = releaseYear;
         Rating = 0.0; 
     }
+        public void ChangeRating(int amount) {
+        if (amount == 0) {
+            return;
+        }
+        Rating += amount;
+    }
 }
